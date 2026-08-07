@@ -185,7 +185,7 @@ def parabolic_fitting(PDF_title, unique_cycles, cycle_pts, cycle_medians, median
     fit_window_minima: leftmost side of the x-axis (phase) of the window in which the parabola will be fitted over the data
     fit_window_maxima: rightmost side of the x-axis (phase) of the window in which the parabola will be fitted over the data
 
-    Returns: Fitted phase and magnitude values with uncertainties around phases = 0.0, 0.25, 0.50, and 0.75; 
+    Returns: Fitted phase and magnitude values with uncertainties near phases = 0.0, 0.25, 0.50, and 0.75; 
     and calculated differences in minima and maxima for each fitted cycle with uncertainties 
     '''
     # Initializing a PDF file where fitted plots will eventually be saved for this dataset
